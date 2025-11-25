@@ -1,0 +1,4 @@
+git clone https://bank-docs-ai.lovable.app
+cd pdf-to-excel
+npm install
+npm run dev
